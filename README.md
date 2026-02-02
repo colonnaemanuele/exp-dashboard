@@ -6,6 +6,6 @@ Una dashboard per monitorare esperimenti ML (Locali e WandB).
 
 Puoi lanciare la dashboard direttamente da GitHub con un comando singolo:
 
-<!-- ```bash
-uvx --from git+[https://github.com/TUO_NOME/TUA_REPO](https://github.com/TUO_NOME/TUA_REPO) app
-``` -->
+```bash
+uvx --from git+https://github.com/colonnaemanuele/exp-dashboard.git app
+```
