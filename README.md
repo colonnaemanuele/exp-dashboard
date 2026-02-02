@@ -1,13 +1,11 @@
 # 🧪 Experiment Dashboard
 
-Una dashboard unificata e leggera per monitorare i tuoi esperimenti di Machine Learning, compatibile sia con **Log Locali** che con **WandB**.
+Una dashboard per monitorare esperimenti ML (Locali e WandB).
 
-## 🚀 Utilizzo Rapido (via uvx)
+## 🚀 Run Rapida (Zero Setup)
 
-Puoi lanciare questa dashboard direttamente da GitHub senza clonare manualmente la repo, usando [uv](https://github.com/astral-sh/uv).
-
-Sostituisci `TUA_USERNAME/TUA_REPO` con i tuoi dati:
+Puoi lanciare la dashboard direttamente da GitHub con un comando singolo:
 
 <!-- ```bash
-uvx --from git+[https://github.com/TUA_USERNAME/TUA_REPO](https://github.com/TUA_USERNAME/TUA_REPO) exp-dash
+uvx --from git+[https://github.com/TUO_NOME/TUA_REPO](https://github.com/TUO_NOME/TUA_REPO) app
 ``` -->

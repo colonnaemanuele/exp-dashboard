@@ -1,18 +1,17 @@
 [project]
 name = "experiment-dashboard"
 version = "0.1.0"
-description = "My custom dashboard for WandB and Local experiments."
+description = "Streamlit dashboard for local and WandB experiments."
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
     "streamlit>=1.30.0",
     "pandas>=2.0.0",
-    "watchdog" 
+    "watchdog"
 ]
 
 [project.scripts]
-# Questo crea il comando 'exp-dash' che userai con uvx
-exp-dash = "dashboard.cli:main"
+app = "dashboard.cli:main"
 
 [build-system]
 requires = ["hatchling"]
